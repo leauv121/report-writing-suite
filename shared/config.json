@@ -1,0 +1,51 @@
+{
+  "suite": {
+    "name": "report-writing-suite",
+    "version": "1.0.0",
+    "description": "报告撰写工具套件：包含AI率检测、降AI改写、报告生成三个技能"
+  },
+  "workspace": {
+    "materials_dir": "报告要求以及背景/",
+    "style_ref_dir": "文笔参考/",
+    "output_dir": "成品/"
+  },
+  "defaults": {
+    "report_type": "通用",
+    "target_ai_rate": 35.0,
+    "max_iteration_rounds": 3,
+    "encoding": "utf-8"
+  },
+  "ai_detection": {
+    "weights": {
+      "vocabulary": 0.25,
+      "sentence_structure": 0.25,
+      "logic_pattern": 0.25,
+      "content_depth": 0.25
+    },
+    "risk_thresholds": {
+      "low": 30,
+      "medium": 55,
+      "high": 80,
+      "critical": 80
+    },
+    "min_paragraph_length": 20
+  },
+  "ai_reduction": {
+    "max_rounds": 3,
+    "strategies": ["vocabulary", "sentence", "logic", "content"],
+    "preservation_rules": [
+      "保留核心观点和论证逻辑",
+      "保留必要的专业术语",
+      "保留引用的数据和政策表述",
+      "保留报告的基本格式和结构"
+    ]
+  },
+  "report_generation": {
+    "supported_types": [
+      "思政", "国安", "博雅", "活动", "通识", "读书", "社会实践"
+    ],
+    "default_min_words": 1500,
+    "default_max_words": 3000
+  },
+  "_note": "此配置文件中不包含任何密钥或敏感信息。API密钥等请通过环境变量配置。"
+}

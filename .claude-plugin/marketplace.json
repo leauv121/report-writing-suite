@@ -1,0 +1,23 @@
+{
+  "name": "report-writing-suite",
+  "plugins": [
+    {
+      "name": "ai-detection-skill",
+      "description": "检测中文文本的AI生成概率，支持四维分析（词汇、句式、逻辑、内容）",
+      "source": "skills/ai-detection-skill/SKILL.md",
+      "skills": ["ai-detection-skill"]
+    },
+    {
+      "name": "ai-reduction-skill",
+      "description": "降低中文文本的AI生成率，支持五大改写策略",
+      "source": "skills/ai-reduction-skill/SKILL.md",
+      "skills": ["ai-reduction-skill"]
+    },
+    {
+      "name": "report-writing-skill",
+      "description": "根据参考材料撰写各类中文报告，支持AI率自迭代优化",
+      "source": "skills/report-writing-skill/SKILL.md",
+      "skills": ["report-writing-skill"]
+    }
+  ]
+}
